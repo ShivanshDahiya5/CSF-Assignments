@@ -1,0 +1,8 @@
+# Development Process
+
+1. Read assignment brief and identified requirements.
+2. Designed minimal feature set: add, list, mark done, delete, save/load.
+3. Implemented `todo.py` with modular functions: load/save, add_task, list_tasks, mark_done, delete_task.
+4. Tested locally in VS Code terminal.
+5. Created `.gitignore`, `README.md`, and `docs/`.
+6. Committed regularly with meaningful messages and pushed to GitHub.
